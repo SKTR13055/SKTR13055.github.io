@@ -1,6 +1,6 @@
 ---
 title: "TryHackMe - OhSint"
-date: 2026-12-66 10:00:00 +0530
+date: 2026-12-06 10:00:00 +0530
 categories: [TryHackMe]   
 tags: [OSINT, linux, Information_Gathering, Reconnaissance, ExifTool, Wigle]
 image:
